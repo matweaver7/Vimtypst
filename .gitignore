@@ -1,0 +1,10 @@
+# Generated help tags
+doc/tags
+
+# Output from compiling test documents
+*.pdf
+
+# Local tooling
+.luarc.json
+.tests/
+.DS_Store
